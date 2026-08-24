@@ -1,0 +1,1 @@
+this is a project for a tech blog/journal for clean code and clean architecture
